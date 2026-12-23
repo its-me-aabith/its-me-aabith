@@ -4,11 +4,11 @@
 
 # Hi, I'm Aabith 👋
 
-### Creator of ZELLA — Malayali AI Friend 💜
+### Creator of NEELU — Malayali AI Friend 💜
 
 Visual creator • Cinema edits • Building apps from Kerala, India 🇮🇳
 
-[![ZELLA Website](https://img.shields.io/badge/ZELLA-Website-ff2fa0?style=for-the-badge)](https://its-me-aabith.github.io/zella-malayali-ai-friend/)
+[![NEELU Website](https://img.shields.io/badge/NEELU-Website-ff2fa0?style=for-the-badge)](https://neelu-malayali-ai-friend.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40_.ae._mp4_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.ae._mp4_)
 
 </div>
@@ -17,12 +17,12 @@ Visual creator • Cinema edits • Building apps from Kerala, India 🇮🇳
 
 ## 💜 Featured Project
 
-### [ZELLA — Malayali AI Friend](https://github.com/its-me-aabith/zella-malayali-ai-friend)
+### [NEELU — Malayali AI Friend](https://github.com/its-me-aabith/neelu-malayali-ai-friend)
 
 A Malayali AI friend app with offline care, XP levels, games, skins,
 online Gemini chat, voice, reminders, weather and app controls.
 
-🌐 **Website:** https://its-me-aabith.github.io/zella-malayali-ai-friend/
+🌐 **Website:** https://neelu-malayali-ai-friend.vercel.app/
 
 ---
 
@@ -35,13 +35,13 @@ online Gemini chat, voice, reminders, weather and app controls.
 
 ## 🛠️ Tech I Use
 
-`Python` `Flask` `JavaScript` `HTML` `CSS` `Android` `Gemini AI` `GitHub Pages`
+`Python` `Flask` `JavaScript` `HTML` `CSS` `Android` `Gemini AI` `Vercel`
 
 ## 📌 Connect With Me
 
 - Instagram (edits): [@_.ae._mp4_](https://instagram.com/_.ae._mp4_)
 - Instagram (personal): [@its.me_aabith_](https://instagram.com/its.me_aabith_)
-- ZELLA Website: [its-me-aabith.github.io/zella-malayali-ai-friend](https://its-me-aabith.github.io/zella-malayali-ai-friend/)
+- NEELU Website: [neelu-malayali-ai-friend.vercel.app](https://neelu-malayali-ai-friend.vercel.app/)
 
 ---
 
